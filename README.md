@@ -13,6 +13,10 @@ To write a YACC program to recognize the grammar anb where n>=10.
 7.	Compile these with the C compiler as gcc lex.yy.c y.tab.c
 8.	Enter a string as input and it is identified as valid or invalid.
 # PROGRAM:
+```
+
 # OUTPUT
+<img width="1600" height="931" alt="image" src="https://github.com/user-attachments/assets/9ba6ff6d-c5de-4b8e-8f30-3b2abec98429" />
+
 # RESULT
 The YACC program to recognize the grammar anb where n>=10 is executed successfully and the output is verified.
